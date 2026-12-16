@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>«Легко. Fresh» — бізнес-план проєкту МХП</title>
+<meta name="claude:search" content="Сайт навчального бізнес-плану «Легко. Fresh»: виробництво охолоджених готових страв із курятини на базі МХП. Ключові цифри, ринок, виробництво, команда, фінансовий прогноз, ризики, календарний план і відповіді на запитання. Схожий на презентацію інвестиційного проєкту.">
+<style>
+:root{--bg:#f2f7f5;--card:#fff;--ink:#12292b;--mut:#4d6567;--line:#d3e0dd;--acc:#2f8f5b;--cold:#2b87ad;--warm:#d9622b;--soft:#e4f0ec;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1c1d;--card:#162729;--ink:#e6f1ee;--mut:#9db6b3;--line:#27403f;--acc:#5fc28d;--cold:#6cc0e3;--warm:#f08a55;--soft:#1c3335;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1c1d;--card:#162729;--ink:#e6f1ee;--mut:#9db6b3;--line:#27403f;--acc:#5fc28d;--cold:#6cc0e3;--warm:#f08a55;--soft:#1c3335;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding:10px 20px;scrollbar-width:none}
+nav a{white-space:nowrap;padding:6px 12px;border-radius:99px;color:var(--mut);text-decoration:none;font-size:15px}
+nav a:hover,nav a:focus-visible{background:var(--soft);color:var(--ink);outline:none}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+header{padding:56px 0 36px}
+header h1{font-size:clamp(38px,8vw,68px);letter-spacing:-.02em}
+header p{max-width:60ch;font-size:20px;color:var(--mut);margin:16px 0 0}
+.chain{margin:28px 0 0;display:flex;align-items:center;gap:12px;font-size:15px;color:var(--mut)}
+.chain i{flex:1;height:8px;border-radius:99px;background:linear-gradient(90deg,var(--cold),var(--acc) 60%,var(--warm));max-width:340px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:30px 0 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.kpi b{display:block;font:700 30px/1.1 Georgia,serif;color:var(--acc)}
+.kpi span{font-size:14px;color:var(--mut)}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,5vw,38px);margin-bottom:18px}
+h3{font-size:21px;margin:26px 0 8px}
+p{margin:0 0 14px;max-width:68ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.box b{display:block;margin-bottom:4px}
+.note{font-size:15px;color:var(--mut)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
+th,td{padding:9px 12px;text-align:right;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+tr:last-child td{border-bottom:0}
+th{background:var(--soft);font-weight:600}
+.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px 12px 46px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:12px;top:12px;width:24px;height:24px;border-radius:50%;background:var(--acc);color:#fff;font-size:13px;display:grid;place-items:center;font-weight:700}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+button{font:inherit;font-size:15px;padding:7px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--cold);outline-offset:2px}
+svg text{fill:var(--mut);font:12px system-ui,sans-serif}
+.bar{display:grid;grid-template-columns:minmax(120px,210px) 1fr 70px;gap:10px;align-items:center;margin:8px 0;font-size:15px}
+.bar i{display:block;height:16px;border-radius:4px;background:var(--warm)}
+.bar.c i{background:var(--cold)}
+.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:8px 0;padding:0 16px}
+summary{cursor:pointer;padding:13px 0;font-weight:600;list-style-position:outside}
+details p{padding-bottom:6px}
+.tl{border-left:3px solid var(--acc);margin:0;padding:0 0 0 18px;list-style:none}
+.tl li{margin:0 0 14px}
+.tl b{display:block}
+footer{padding:32px 0 56px;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
+footer a{color:var(--cold);word-break:break-all}
+.tag{display:inline-block;font-size:13px;background:var(--soft);border-radius:99px;padding:2px 10px;color:var(--mut)}
+.visual{margin:18px 0;overflow:hidden;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.visual img,.visual>svg{display:block;width:100%;height:clamp(220px,34vw,360px)}
+.visual figcaption{padding:10px 14px;color:var(--mut);font-size:14px}
+.company-profile{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:14px}
+.company-profile .box{min-height:150px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:560px){.bar{grid-template-columns:1fr 60px}.bar i{grid-column:1/-1;order:3}body{font-size:16px}}
+</style>
+</head>
+<body>
+<nav aria-label="Розділи"><div class="wrap">
+<a href="#product">Продукт</a><a href="#market">Ринок</a><a href="#production">Виробництво</a><a href="#team">Команда</a><a href="#finance">Фінанси</a><a href="#risks">Ризики</a><a href="#plan">Графік</a><a href="#faq">Запитання</a><a href="#docs">Матеріали</a>
+</div></nav>
+
+<header><div class="wrap">
+<span class="tag">Навчальний бізнес-план · «Бізнес-планування», ВНТУ</span>
+<h1 style="margin-top:14px">Легко. Fresh</h1>
+<p>Охолоджені готові страви з курятини від МХП: 12 страв, порція 350 г, свіжі 5–7 діб. Виробництво на базі діючих потужностей групи у Вінницькій області.</p>
+<div class="chain" aria-label="Режим зберігання 0–4 градуси"><span>0 °C</span><i></i><span>4 °C · холодовий ланцюг від цеху до полиці</span></div>
+<div class="kpis">
+<div class="kpi"><b>538,2 млн грн</b><span>інвестиції (12 млн дол.), власні кошти МХП</span></div>
+<div class="kpi"><b>3,7 року</b><span>окупність (4,5 з дисконтуванням)</span></div>
+<div class="kpi"><b>496 млн грн</b><span>NPV за ставки 18 %</span></div>
+<div class="kpi"><b>43,5 %</b><span>IRR; депозит дає 11,5 % після податку</span></div>
+<div class="kpi"><b>26,9 %</b><span>потужності — точка беззбитковості</span></div>
+</div>
+</div></header>
+
+<main>
+<section id="product"><div class="wrap">
+<h2>Продукт</h2>
+<figure class="visual">
+<svg viewBox="0 0 800 360" role="img" aria-label="Охолоджена готова страва з курятини та овочів"><rect width="800" height="360" fill="#eef5e8"/><rect x="95" y="70" width="610" height="220" rx="28" fill="#fff" stroke="#a9bda6" stroke-width="5"/><circle cx="400" cy="180" r="108" fill="#d9eacb"/><path d="M320 195c28-70 132-70 160 0-24 58-136 58-160 0Z" fill="#d96c3a"/><path d="M360 120c22-30 58-30 80 0-18 20-62 20-80 0Z" fill="#f3a45d"/><g fill="#76a95c"><circle cx="350" cy="153" r="18"/><circle cx="430" cy="168" r="22"/><circle cx="382" cy="220" r="16"/></g><path d="M130 235h80M590 235h80" stroke="#78b28a" stroke-width="12" stroke-linecap="round"/></svg>
+<figcaption>Порція, зібрана навколо курятини, овочів і гарніру</figcaption>
+</figure>
+<p>Охолоджені страви, які достатньо розігріти в мікрохвильовій печі: запечена куряча грудка з овочами, плов із куркою, котлети з пюре, тефтелі з рисом, куряче філе з гречкою, паста з куркою, салат, крем-суп, боул та інші. Без консервантів; зберігання 0–4 °C, до 10 діб у модифікованому газовому середовищі.</p>
+<div class="grid">
+<div class="box"><b>Для кого</b>Містяни 25–45 років, офісні працівники, сім’ї, користувачі онлайн-доставки.</div>
+<div class="box"><b>Чим кращий</b>Свіжіший за заморожені страви; контроль якості від птахофабрики до полиці; відомі бренди МХП.</div>
+<div class="box"><b>Ціна</b>Виробника 89,7 грн за порцію, на полиці близько 135 грн. Повна собівартість 69 грн, мінімальна ціна, за якої NPV = 0, — 77,8 грн.</div>
+<div class="box"><b>Захист</b>Бренд «Легко!», суббренд «Легко. Fresh» потребує реєстрації; рецептури — комерційна таємниця.</div>
+</div>
+<h3>Канали збуту</h3>
+<p>3–4 торговельні мережі (частка однієї — не більше 35 %), власні й партнерські точки МХП («М’ясомаркет», Döner Маркет), онлайн-доставка, B2B-канал MHP Food Service; експорт — наступний етап.</p>
+</div></section>
+
+<section id="market"><div class="wrap">
+<h2>Ринок і конкуренти</h2>
+<figure class="visual">
+<svg viewBox="0 0 800 360" role="img" aria-label="Торговельні мережі і ринок"><rect width="800" height="360" fill="#edf6f7"/><rect x="90" y="55" width="620" height="250" rx="18" fill="#fff" stroke="#9dbdc4" stroke-width="5"/><rect x="125" y="105" width="550" height="150" fill="#d7e8eb"/><g fill="#3f8f67"><rect x="145" y="145" width="90" height="110"/><rect x="255" y="105" width="90" height="150"/><rect x="365" y="125" width="90" height="130"/><rect x="475" y="85" width="90" height="170"/><rect x="585" y="165" width="70" height="90"/></g><g stroke="#fff" stroke-width="4"><path d="M190 145v110M300 105v150M410 125v130M520 85v170M620 165v90"/></g></svg>
+<figcaption>Позиціонування в мережевому retail і через доставку</figcaption>
+</figure>
+<div class="grid">
+<div class="box"><b>53 %</b>частка МХП на ринку курятини в Україні; найближчий конкурент — близько 5,7 %.</div>
+<div class="box"><b>1,39 млн т</b>виробництво м’яса птиці у 2025 р.; споживання близько 28 кг на особу.</div>
+<div class="box"><b>117,9 грн/кг</b>ціна курячої тушки в грудні 2025 р. (за рік +28 %).</div>
+</div>
+<h3>Продажі перероблених продуктів МХП, тис. т</h3>
+<div class="bar c"><span>2023</span><i style="width:35%"></i><span>37,6</span></div>
+<div class="bar c"><span>2024</span><i style="width:42%"></i><span>45,1</span></div>
+<div class="bar c"><span>2025</span><i style="width:54%"></i><span>57,3</span></div>
+<div class="bar c"><span>2030 (прогноз)</span><i style="width:100%"></i><span>≈106</span></div>
+<p class="note">Проєкту потрібно лише близько 2 тис. т приросту на рік при загальному прирості групи близько 9,8 тис. т.</p>
+<h3>Конкурентна позиція (експертна оцінка, 5 балів)</h3>
+<div class="bar c"><span>Легко. Fresh</span><i style="width:68%"></i><span>3,40</span></div>
+<div class="bar"><span>Улар</span><i style="width:53%"></i><span>2,65</span></div>
+<div class="bar"><span>Птахокомплекс Дніпровський</span><i style="width:47%"></i><span>2,35</span></div>
+<p class="note">Найслабший фактор проєкту — ціна: страви з високою доданою вартістю дорожчі за сиру продукцію. Стратегія — диференціація: якість, безпечність, бренди й канали збуту.</p>
+</div></section>
+
+<section id="production"><div class="wrap">
+<h2>Виробництво</h2>
+<figure class="visual">
+<svg viewBox="0 0 800 360" role="img" aria-label="Виробничий цех та склад"><rect width="800" height="360" fill="#eef3f2"/><rect x="70" y="90" width="660" height="200" rx="16" fill="#fff" stroke="#91aaa6" stroke-width="5"/><g fill="#58a67e"><rect x="115" y="150" width="120" height="140"/><rect x="270" y="115" width="180" height="175"/><rect x="485" y="150" width="200" height="140"/></g><g fill="#cde5d8"><rect x="140" y="180" width="70" height="50"/><rect x="300" y="145" width="120" height="145"/><rect x="515" y="180" width="140" height="110"/></g><path d="M70 290h660" stroke="#5a7c77" stroke-width="10"/><path d="M270 115l90-55 90 55" fill="#a9cbbb"/></svg>
+<figcaption>Модуль виробництва, охолоджений склад і доставка за температурним режимом</figcaption>
+</figure>
+<p>Потужність 6 тис. т на рік (17,14 млн порцій, близько 57 тис. на добу). Реальна — близько 4,7 тис. т (78 %) у дві зміни по 8 годин, 300 днів на рік; для 6 тис. т у 2030 р. потрібна третя зміна у пікові періоди. Корпус близько 4000 м², охолоджений склад близько 800 м². Сировина: близько 3,4 тис. т курятини власних птахофабрик (0,5 % їх виробництва). Основна лінія — від міжнародного постачальника, допоміжне обладнання — від українських виробників.</p>
+<ol class="steps">
+<li>Приймання сировини</li><li>Підготовка</li><li>Термообробка</li><li>Шокове охолодження до +3 °C</li><li>Порціонування й фасування (МГС)</li><li>Маркування</li><li>Охолоджений склад, 0–4 °C</li><li>Відвантаження рефрижераторами</li>
+</ol>
+<p class="note" style="margin-top:12px">Безпечність: НАССР, ISO 22000, лабораторний контроль, температурний контроль на всьому шляху.</p>
+</div></section>
+
+<section id="team"><div class="wrap">
+<h2>Команда</h2>
+<figure class="visual">
+<svg viewBox="0 0 800 360" role="img" aria-label="Команда фахівців"><rect width="800" height="360" fill="#f2f5ed"/><circle cx="400" cy="155" r="62" fill="#69a97f"/><circle cx="400" cy="142" r="31" fill="#f0c79c"/><path d="M330 250c5-58 35-88 70-88s65 30 70 88Z" fill="#69a97f"/><circle cx="270" cy="180" r="42" fill="#f0c79c"/><circle cx="530" cy="180" r="42" fill="#f0c79c"/><path d="M220 290c4-52 22-78 50-78s46 26 50 78ZM480 290c4-52 22-78 50-78s46 26 50 78Z" fill="#91b99f"/></svg>
+<figcaption>Управління, виробництво, якість і продажі в єдиній операційній команді</figcaption>
+</figure>
+<div class="grid">
+<div class="box"><b>184 особи</b>147 виробничих і 37 управлінського персоналу.</div>
+<div class="box"><b>63 → 119 → 156 → 184</b>поетапний набір у 2027–2030 рр.</div>
+<div class="box"><b>88,4 млн грн на рік</b>фонд оплати праці з ЄСВ (5,7 % виручки), середня зарплата близько 32,8 тис. грн.</div>
+</div>
+<p style="margin-top:14px">Форма — дочірнє ТОВ МХП: окремий облік, відокремлення ризиків, можливість залучити партнера. Охорона, прибирання, транспорт і дезінфекція — аутсорсинг.</p>
+<h3>Про компанію МХП</h3>
+<div class="company-profile">
+<div class="box"><b>Вертикальна інтеграція</b>Контроль ключових етапів — від вирощування зерна й сировини до переробки, брендування та доступу до торговельних мереж.</div>
+<div class="box"><b>Портфель брендів</b>Група поєднує курячі й перероблені продукти, готові формати, HoReCa-напрям і власні торгові точки.</div>
+<div class="box"><b>Захист ціноутворення</b>Власна сировина може зменшувати залежність від короткострокових коливань ринку та підвищує стійкість ланцюга поставок.</div>
+<div class="box"><b>Масштаб діяльності</b>Підприємства МХП охоплюють Україну; брендова мережа й досвід роботи з великими ритейлерами створюють базу для швидкого запуску.</div>
+</div>
+</div></section>
+
+<section id="finance"><div class="wrap">
+<h2>Фінанси</h2>
+<figure class="visual">
+<svg viewBox="0 0 800 360" role="img" aria-label="Фінансові показники та графік"><rect width="800" height="360" fill="#eff4f2"/><rect x="75" y="55" width="650" height="250" rx="20" fill="#fff" stroke="#9bb3ad" stroke-width="5"/><g fill="#55a17a"><rect x="130" y="220" width="65" height="45"/><rect x="225" y="190" width="65" height="75"/><rect x="320" y="155" width="65" height="110"/><rect x="415" y="125" width="65" height="140"/><rect x="510" y="95" width="65" height="170"/><rect x="605" y="65" width="65" height="200"/></g><path d="M120 265h590M120 265V70" fill="none" stroke="#607d76" stroke-width="5"/><path d="M145 195l100-25 95-35 100-45 95-30 85-25" fill="none" stroke="#d66b3a" stroke-width="8" stroke-linecap="round"/></svg>
+<figcaption>Інвестиційна оцінка: виручка, EBITDA, грошові потоки та окупність</figcaption>
+</figure>
+<h3>Структура інвестицій, млн грн</h3>
+<div class="bar c"><span>Обладнання</span><i style="width:100%"></i><span>322,9</span></div>
+<div class="bar c"><span>Будівлі й комунікації</span><i style="width:50%"></i><span>161,5</span></div>
+<div class="bar c"><span>Довиробничі витрати</span><i style="width:7.7%"></i><span>25,0</span></div>
+<div class="bar c"><span>Початковий обіговий капітал</span><i style="width:8.9%"></i><span>28,8</span></div>
+<h3>Прогноз, млн грн</h3>
+<div class="tabs" role="group" aria-label="Показник">
+<button aria-pressed="true" data-k="rev">Виручка</button><button aria-pressed="false" data-k="ebitda">EBITDA</button><button aria-pressed="false" data-k="np">Чистий прибуток</button><button aria-pressed="false" data-k="cum">Накопичений потік</button>
+</div>
+<div class="box"><svg id="ch" viewBox="0 0 640 260" width="100%" role="img" aria-label="Графік прогнозу"></svg></div>
+<div class="tw" style="margin-top:14px"><table>
+<tr><th>Показник</th><th>2027</th><th>2028</th><th>2029</th><th>2030</th><th>2031</th><th>2032</th><th>2033</th></tr>
+<tr><td>Виручка</td><td>77</td><td>658</td><td>1 408</td><td>1 884</td><td>2 016</td><td>2 157</td><td>2 308</td></tr>
+<tr><td>EBITDA</td><td>-11</td><td>128</td><td>321</td><td>439</td><td>470</td><td>503</td><td>538</td></tr>
+<tr><td>Чистий прибуток</td><td>-22</td><td>72</td><td>226</td><td>323</td><td>348</td><td>376</td><td>408</td></tr>
+<tr><td>Вільний грошовий потік</td><td>-525</td><td>75</td><td>217</td><td>334</td><td>384</td><td>410</td><td>438</td></tr>
+<tr><td>Накопичений потік</td><td>-525</td><td>-450</td><td>-233</td><td>102</td><td>486</td><td>896</td><td>1 334</td></tr>
+</table></div>
+<p class="note" style="margin-top:12px">Ціни й витрати індексуються на 7 % щороку, податок на прибуток 18 %. Беззбитковість — 4,61 млн порцій на рік. Депозит під 14 % (11,5 % після податку) за інфляції 12,5 % дає реально близько −0,9 %.</p>
+<h3>МХП: фінансова база</h3>
+<p>У 2025 р. виручка МХП — 3766 млн дол. (+23,6 %), чистий прибуток — 187 млн дол., скоригований EBITDA — 569 млн дол., чистий борг — 1532 млн дол. (2,69 EBITDA). Проєкт становить 2,9 % грошових коштів групи (415 млн дол.), тому фінансується власними коштами.</p>
+</div></section>
+
+<section id="risks"><div class="wrap">
+<h2>Ризики</h2>
+<figure class="visual">
+<svg viewBox="0 0 800 360" role="img" aria-label="Попередження про ризики"><rect width="800" height="360" fill="#f5f2ed"/><path d="M400 45l280 270H120Z" fill="#f0be62"/><path d="M400 85l215 205H185Z" fill="#fff6df"/><circle cx="400" cy="215" r="42" fill="#d8653b"/><text x="400" y="230" text-anchor="middle" font-family="Arial" font-size="58" font-weight="700" fill="#fff">!</text></svg>
+<figcaption>Попередній контроль цін, попиту, витрат і безперервності постачання</figcaption>
+</figure>
+<p>Виявлено 12 ризиків. Найбільші втрати NPV, млн грн:</p>
+<div class="bar"><span>Ціна −10 %</span><i style="width:100%"></i><span>−375</span></div>
+<div class="bar"><span>Нові конкуренти</span><i style="width:73%"></i><span>−273</span></div>
+<div class="bar"><span>Змінні витрати +10 %</span><i style="width:72%"></i><span>−269</span></div>
+<div class="bar"><span>Втрата однієї мережі</span><i style="width:62%"></i><span>−232</span></div>
+<div class="grid" style="margin-top:14px">
+<div class="box"><b>Критичні значення</b>ціна 77,8 грн; обсяг 52,7 % плану; змінні витрати +18,4 %.</div>
+<div class="box"><b>Песимістичний сценарій</b>NPV −232 млн грн; ймовірність збитку — 8,6 %.</div>
+<div class="box"><b>Заходи</b>диверсифікація каналів, контракти з мережами, резервне енергопостачання, штрафи в контракті на обладнання, хеджування курсу, резерв 10 % інвестицій, страхування майна, переривання діяльності й відповідальності.</div>
+</div>
+</div></section>
+
+<section id="plan"><div class="wrap">
+<h2>Календарний план</h2>
+<figure class="visual">
+<svg viewBox="0 0 800 360" role="img" aria-label="Календарний план"><rect width="800" height="360" fill="#edf4f0"/><rect x="90" y="55" width="620" height="250" rx="18" fill="#fff" stroke="#99b6aa" stroke-width="5"/><rect x="90" y="55" width="620" height="60" rx="18" fill="#5ba17b"/><g fill="#dde8e1"><rect x="125" y="145" width="150" height="28" rx="14"/><rect x="295" y="145" width="150" height="28" rx="14"/><rect x="465" y="145" width="210" height="28" rx="14"/><rect x="125" y="205" width="220" height="28" rx="14"/><rect x="365" y="205" width="310" height="28" rx="14"/><rect x="125" y="265" width="550" height="16" rx="8"/></g><g fill="#d96d3d"><circle cx="125" cy="265" r="12"/><circle cx="300" cy="265" r="12"/><circle cx="475" cy="265" r="12"/><circle cx="675" cy="265" r="12"/></g></svg>
+<figcaption>Підготовка майданчика → монтаж → пілот → комерційний запуск</figcaption>
+</figure>
+<ul class="tl">
+<li><b>Підготовка · 3 місяці</b>ТЕО, вибір майданчика, замовлення обладнання.</li>
+<li><b>Монтаж, сертифікація, набір персоналу · 6 місяців</b></li>
+<li><b>Пілотні партії</b>у 3–4 мережах, за 3 місяці до запуску.</li>
+<li><b>Комерційний запуск · жовтень–грудень 2027</b></li>
+<li><b>Вихід на потужність · 2030</b>З урахуванням затримок слід закласти ще 2–3 місяці.</li>
+</ul>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2>Відповіді на запитання</h2>
+<figure class="visual">
+<svg viewBox="0 0 800 360" role="img" aria-label="Питання і відповіді"><rect width="800" height="360" fill="#f3f5ef"/><circle cx="400" cy="180" r="125" fill="#ddebcf"/><circle cx="400" cy="180" r="92" fill="#fff"/><text x="400" y="220" text-anchor="middle" font-family="Georgia" font-size="150" font-weight="700" fill="#55906c">?</text></svg>
+<figcaption>Зручна щоденна порція для офісу, дому та доставки</figcaption>
+</figure>
+<details><summary>Чим проєкт відрізняється від LaStrava та «Легко!»?</summary><p>Це охолоджені страви зі стислим терміном придатності для мереж і доставки; наявні продукти розраховані на інші формати. Частку заміщення (20 %) враховано.</p></details>
+<details><summary>Чому ціна 89,7 грн?</summary><p>Повна собівартість 69 грн плюс націнка 30 %. Це близько 256 грн за кілограм; нижня межа ціни — 77,8 грн.</p></details>
+<details><summary>Що, якщо мережі знизять ціну на 10 %?</summary><p>NPV зменшиться з 496 до 121 млн грн, проєкт лишається прибутковим; критичне зниження — 13,2 %.</p></details>
+<details><summary>Звідки гарантія попиту?</summary><p>Гарантії немає. Ризик знижують пілот у 3–4 мережах, контракти з мінімальними обсягами та власні точки МХП.</p></details>
+<details><summary>Чому не взяти кредит?</summary><p>Власні кошти групи дешевші (кредит у гривні близько 20 %*), а проєкт — лише 2,9 % її грошових коштів.</p></details>
+<details><summary>Чому проєкт кращий за депозит?</summary><p>IRR 43,5 % проти 11,5 % після податку; реальна дохідність депозиту від’ємна. У песимістичному сценарії депозит вигідніший.</p></details>
+<details><summary>Чи вистачить сировини?</summary><p>Так: потрібно 3,4 тис. т курятини — 0,5 % виробництва МХП в Україні (677 тис. т у 2025 р.).</p></details>
+<details><summary>Скільки персоналу й де його взяти?</summary><p>184 особи; ключові фахівці — з діючих заводів групи; масові посади — служби зайнятості та інтернет; резерв 10 %.</p></details>
+<details><summary>Яка максимальна втрата?</summary><p>Близько 328 млн грн (61 % інвестицій) при зупинці через два роки за припущення часткового продажу майна*; обладнання можна перепрофілювати.</p></details>
+<details><summary>Що з безпечністю та відкликанням?</summary><p>НАССР, ISO 22000, лабораторія, температурний контроль. Відкликання партії (списання 8 % виручки) зменшило б NPV на 195 млн грн; передбачено страхування відповідальності.</p></details>
+<details><summary>Чи можливий експорт?</summary><p>Так, після сертифікації за вимогами ЄС; для готових страв це наступний етап, а не частина базового плану.</p></details>
+</div></section>
+
+<section id="docs"><div class="wrap">
+<h2>Матеріали проєкту</h2>
+<figure class="visual">
+<svg viewBox="0 0 800 360" role="img" aria-label="Матеріали та документація"><rect width="800" height="360" fill="#edf2f5"/><rect x="120" y="70" width="560" height="220" rx="18" fill="#fff" stroke="#9eb2bb" stroke-width="5"/><g fill="#69a17f"><rect x="170" y="110" width="220" height="140" rx="12"/><rect x="410" y="110" width="220" height="140" rx="12"/></g><g stroke="#fff" stroke-width="7"><path d="M200 145h160M200 170h160M200 195h120M440 145h160M440 170h160M440 195h120"/></g></svg>
+<figcaption>Структура дослідження від ринку до фінансової моделі</figcaption>
+</figure>
+<div class="grid">
+<div class="box"><b>Тема 1–2</b>Бізнес-план у ринковій системі; структура та логіка розроблення.</div>
+<div class="box"><b>Тема 3–4</b>Підготовча стадія (PEST, SWOT, стратегії); продукт і ринок.</div>
+<div class="box"><b>Тема 5–6</b>План маркетингу; план виробництва (ТЕО, обладнання, потужність).</div>
+<div class="box"><b>Тема 7–8</b>Організаційний план; фінансовий план.</div>
+<div class="box"><b>Тема 9–10</b>Ризики й страхування; оформлення, презентація та експертиза.</div>
+</div>
+</div></section>
+</main>
+
+<script>
+(function(){
+var Y=[2027,2028,2029,2030,2031,2032,2033];
+var D={rev:[77,658,1408,1884,2016,2157,2308],ebitda:[-11,128,321,439,470,503,538],np:[-22,72,226,323,348,376,408],cum:[-525,-450,-233,102,486,896,1334]};
+var svg=document.getElementById('ch'),NS='http://www.w3.org/2000/svg';
+function el(n,a,t){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(t!==undefined)e.textContent=t;svg.appendChild(e);return e}
+function fmt(v){return String(v).replace('-','\u2212').replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0')}
+function draw(k){
+  while(svg.firstChild)svg.removeChild(svg.firstChild);
+  var v=D[k],mx=Math.max.apply(null,v.concat(0)),mn=Math.min.apply(null,v.concat(0)),L=40,R=620,T=24,B=226,rng=(mx-mn)||1;
+  function y(x){return T+(mx-x)/rng*(B-T)}
+  var w=(R-L)/v.length,z=y(0);
+  el('line',{x1:L,x2:R,y1:z,y2:z,stroke:'currentColor','stroke-opacity':.3});
+  v.forEach(function(x,i){
+    var bx=L+i*w+w*.18,bw=w*.64,top=Math.min(y(x),z),h=Math.abs(y(x)-z);
+    el('rect',{x:bx,y:top,width:bw,height:Math.max(h,1),rx:3,fill:x<0?'#d9622b':'#2f8f5b'});
+    el('text',{x:bx+bw/2,y:x<0?top+h+14:top-6,'text-anchor':'middle'},fmt(x));
+    el('text',{x:bx+bw/2,y:250,'text-anchor':'middle'},Y[i]);
+  });
+}
+var bs=document.querySelectorAll('.tabs button');
+bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(o){o.setAttribute('aria-pressed',o===b)});draw(b.getAttribute('data-k'))})});
+draw('rev');
+})();
+</script>
+</body>
+</html>
