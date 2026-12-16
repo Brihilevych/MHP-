@@ -30,6 +30,13 @@ header p{max-width:60ch;font-size:20px;color:var(--mut);margin:16px 0 0}
 .kpi span{font-size:14px;color:var(--mut)}
 section{padding:44px 0;border-top:1px solid var(--line)}
 h2{font-size:clamp(28px,5vw,38px);margin-bottom:18px}
+.topic h2{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;border-radius:10px}
+.topic h2::after{content:"+";flex:none;width:38px;height:38px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-family:system-ui,sans-serif;font-size:24px;color:var(--acc)}
+.topic.active h2::after{content:"−"}
+.topic.active h2{margin-bottom:18px}
+.topic:not(.active) .wrap>*:not(h2){display:none}
+.topic:not(.active){padding:22px 0}
+.topic h2:hover{color:var(--acc)}
 h3{font-size:21px;margin:26px 0 8px}
 p{margin:0 0 14px;max-width:68ch}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
@@ -95,10 +102,12 @@ footer a{color:var(--cold);word-break:break-all}
 <section id="product"><div class="wrap">
 <h2>Продукт</h2>
 <figure class="visual">
-<svg viewBox="0 0 800 360" role="img" aria-label="Охолоджена готова страва з курятини та овочів"><rect width="800" height="360" fill="#eef5e8"/><rect x="95" y="70" width="610" height="220" rx="28" fill="#fff" stroke="#a9bda6" stroke-width="5"/><circle cx="400" cy="180" r="108" fill="#d9eacb"/><path d="M320 195c28-70 132-70 160 0-24 58-136 58-160 0Z" fill="#d96c3a"/><path d="M360 120c22-30 58-30 80 0-18 20-62 20-80 0Z" fill="#f3a45d"/><g fill="#76a95c"><circle cx="350" cy="153" r="18"/><circle cx="430" cy="168" r="22"/><circle cx="382" cy="220" r="16"/></g><path d="M130 235h80M590 235h80" stroke="#78b28a" stroke-width="12" stroke-linecap="round"/></svg>
+<img src="assets/product.svg" alt="Охолоджена готова страва з курятини та овочів">
 <figcaption>Порція, зібрана навколо курятини, овочів і гарніру</figcaption>
 </figure>
 <p>Охолоджені страви, які достатньо розігріти в мікрохвильовій печі: запечена куряча грудка з овочами, плов із куркою, котлети з пюре, тефтелі з рисом, куряче філе з гречкою, паста з куркою, салат, крем-суп, боул та інші. Без консервантів; зберігання 0–4 °C, до 10 діб у модифікованому газовому середовищі.</p>
+<p>Асортимент планується оновлювати за сезонами та попитом мереж: у меню можуть з’являтися легкі літні страви, ситні зимові варіанти та бестселери з курятиною. Кожна нова позиція проходитиме смакові, харчові й технологічні перевірки, тому розширення не має погіршити стабільність якості.</p>
+<p>Ключова перевага формату — зручність для споживача без повної замороженої м’якої структури. Клієнт отримує вже приготований продукт із коротким часом розігріву, зрозумілою порцією та відомим складом. Для мереж це передбачувана складська модель, а для МХП — можливість комплексно використовувати сировину та існуючі бренди.</p>
 <div class="grid">
 <div class="box"><b>Для кого</b>Містяни 25–45 років, офісні працівники, сім’ї, користувачі онлайн-доставки.</div>
 <div class="box"><b>Чим кращий</b>Свіжіший за заморожені страви; контроль якості від птахофабрики до полиці; відомі бренди МХП.</div>
@@ -112,7 +121,7 @@ footer a{color:var(--cold);word-break:break-all}
 <section id="market"><div class="wrap">
 <h2>Ринок і конкуренти</h2>
 <figure class="visual">
-<svg viewBox="0 0 800 360" role="img" aria-label="Торговельні мережі і ринок"><rect width="800" height="360" fill="#edf6f7"/><rect x="90" y="55" width="620" height="250" rx="18" fill="#fff" stroke="#9dbdc4" stroke-width="5"/><rect x="125" y="105" width="550" height="150" fill="#d7e8eb"/><g fill="#3f8f67"><rect x="145" y="145" width="90" height="110"/><rect x="255" y="105" width="90" height="150"/><rect x="365" y="125" width="90" height="130"/><rect x="475" y="85" width="90" height="170"/><rect x="585" y="165" width="70" height="90"/></g><g stroke="#fff" stroke-width="4"><path d="M190 145v110M300 105v150M410 125v130M520 85v170M620 165v90"/></g></svg>
+<img src="assets/market.svg" alt="Торговельні мережі і ринок">
 <figcaption>Позиціонування в мережевому retail і через доставку</figcaption>
 </figure>
 <div class="grid">
@@ -131,12 +140,14 @@ footer a{color:var(--cold);word-break:break-all}
 <div class="bar"><span>Улар</span><i style="width:53%"></i><span>2,65</span></div>
 <div class="bar"><span>Птахокомплекс Дніпровський</span><i style="width:47%"></i><span>2,35</span></div>
 <p class="note">Найслабший фактор проєкту — ціна: страви з високою доданою вартістю дорожчі за сиру продукцію. Стратегія — диференціація: якість, безпечність, бренди й канали збуту.</p>
+<p>Запуск починається з пілотних партій у кількох мережах: це дозволяє перевірити реальний попит, швидкість обігу й рівень повернень до масштабного виробництва. Контракти передбачають мінімальні обсяги та регулярну передачу даних продажів, що зменшує невизначеність для обох сторін.</p>
+<p>Додатковий ринок охоплює офісні їдальні, корпоративні послуги та доставку боксів. У цих каналах важливі не лише ціна й смак, а й стабільність поставок, індивідуальне пакування та можливість планувати меню наперед.</p>
 </div></section>
 
 <section id="production"><div class="wrap">
 <h2>Виробництво</h2>
 <figure class="visual">
-<svg viewBox="0 0 800 360" role="img" aria-label="Виробничий цех та склад"><rect width="800" height="360" fill="#eef3f2"/><rect x="70" y="90" width="660" height="200" rx="16" fill="#fff" stroke="#91aaa6" stroke-width="5"/><g fill="#58a67e"><rect x="115" y="150" width="120" height="140"/><rect x="270" y="115" width="180" height="175"/><rect x="485" y="150" width="200" height="140"/></g><g fill="#cde5d8"><rect x="140" y="180" width="70" height="50"/><rect x="300" y="145" width="120" height="145"/><rect x="515" y="180" width="140" height="110"/></g><path d="M70 290h660" stroke="#5a7c77" stroke-width="10"/><path d="M270 115l90-55 90 55" fill="#a9cbbb"/></svg>
+<img src="assets/production.svg" alt="Виробничий цех та склад">
 <figcaption>Модуль виробництва, охолоджений склад і доставка за температурним режимом</figcaption>
 </figure>
 <p>Потужність 6 тис. т на рік (17,14 млн порцій, близько 57 тис. на добу). Реальна — близько 4,7 тис. т (78 %) у дві зміни по 8 годин, 300 днів на рік; для 6 тис. т у 2030 р. потрібна третя зміна у пікові періоди. Корпус близько 4000 м², охолоджений склад близько 800 м². Сировина: близько 3,4 тис. т курятини власних птахофабрик (0,5 % їх виробництва). Основна лінія — від міжнародного постачальника, допоміжне обладнання — від українських виробників.</p>
@@ -144,12 +155,14 @@ footer a{color:var(--cold);word-break:break-all}
 <li>Приймання сировини</li><li>Підготовка</li><li>Термообробка</li><li>Шокове охолодження до +3 °C</li><li>Порціонування й фасування (МГС)</li><li>Маркування</li><li>Охолоджений склад, 0–4 °C</li><li>Відвантаження рефрижераторами</li>
 </ol>
 <p class="note" style="margin-top:12px">Безпечність: НАССР, ISO 22000, лабораторний контроль, температурний контроль на всьому шляху.</p>
+<p>Технологічний процес побудований із блокуванням критичних операцій: приймання сировини перевіряється за інгредієнтами й температурою, а випуск партії — за стерильністю, герметичністю пакування й термінами зберігання. У разі відхилення партія затримується до завершення перевірки.</p>
+<p>Електропостачання й охолодження мають резервування критичного обладнання. Для безперервності цеху передбачено резервні генератори, системи контролю температури та аварійні протоколи для відвантаження або утилізації продукції з порушенням холодового ланцюга.</p>
 </div></section>
 
 <section id="team"><div class="wrap">
 <h2>Команда</h2>
 <figure class="visual">
-<svg viewBox="0 0 800 360" role="img" aria-label="Команда фахівців"><rect width="800" height="360" fill="#f2f5ed"/><circle cx="400" cy="155" r="62" fill="#69a97f"/><circle cx="400" cy="142" r="31" fill="#f0c79c"/><path d="M330 250c5-58 35-88 70-88s65 30 70 88Z" fill="#69a97f"/><circle cx="270" cy="180" r="42" fill="#f0c79c"/><circle cx="530" cy="180" r="42" fill="#f0c79c"/><path d="M220 290c4-52 22-78 50-78s46 26 50 78ZM480 290c4-52 22-78 50-78s46 26 50 78Z" fill="#91b99f"/></svg>
+<img src="assets/team.svg" alt="Команда фахівців">
 <figcaption>Управління, виробництво, якість і продажі в єдиній операційній команді</figcaption>
 </figure>
 <div class="grid">
@@ -165,12 +178,14 @@ footer a{color:var(--cold);word-break:break-all}
 <div class="box"><b>Захист ціноутворення</b>Власна сировина може зменшувати залежність від короткострокових коливань ринку та підвищує стійкість ланцюга поставок.</div>
 <div class="box"><b>Масштаб діяльності</b>Підприємства МХП охоплюють Україну; брендова мережа й досвід роботи з великими ритейлерами створюють базу для швидкого запуску.</div>
 </div>
+<p>Навчання персоналу охоплює безпеку харчової продукції, правила санітарії, контроль рецептури й використання обладнання. Ключові технічні посади залучатимуться на внутрішній ротаційній основі МХП, що зменшує час адаптації та забезпечує доступ до досвіду діючих заводів.</p>
+<p>Система мотивації поєднує стандартну оплату праці з преміюванням за якість партій, виконання плану й низький рівень браку. Регулярні зміни в персоналі плануються заздалегідь, щоб не допустити перевантаження виробничих змін і втрати досвіду.</p>
 </div></section>
 
 <section id="finance"><div class="wrap">
 <h2>Фінанси</h2>
 <figure class="visual">
-<svg viewBox="0 0 800 360" role="img" aria-label="Фінансові показники та графік"><rect width="800" height="360" fill="#eff4f2"/><rect x="75" y="55" width="650" height="250" rx="20" fill="#fff" stroke="#9bb3ad" stroke-width="5"/><g fill="#55a17a"><rect x="130" y="220" width="65" height="45"/><rect x="225" y="190" width="65" height="75"/><rect x="320" y="155" width="65" height="110"/><rect x="415" y="125" width="65" height="140"/><rect x="510" y="95" width="65" height="170"/><rect x="605" y="65" width="65" height="200"/></g><path d="M120 265h590M120 265V70" fill="none" stroke="#607d76" stroke-width="5"/><path d="M145 195l100-25 95-35 100-45 95-30 85-25" fill="none" stroke="#d66b3a" stroke-width="8" stroke-linecap="round"/></svg>
+<img src="assets/finance.svg" alt="Фінансові показники та графік">
 <figcaption>Інвестиційна оцінка: виручка, EBITDA, грошові потоки та окупність</figcaption>
 </figure>
 <h3>Структура інвестицій, млн грн</h3>
@@ -194,12 +209,14 @@ footer a{color:var(--cold);word-break:break-all}
 <p class="note" style="margin-top:12px">Ціни й витрати індексуються на 7 % щороку, податок на прибуток 18 %. Беззбитковість — 4,61 млн порцій на рік. Депозит під 14 % (11,5 % після податку) за інфляції 12,5 % дає реально близько −0,9 %.</p>
 <h3>МХП: фінансова база</h3>
 <p>У 2025 р. виручка МХП — 3766 млн дол. (+23,6 %), чистий прибуток — 187 млн дол., скоригований EBITDA — 569 млн дол., чистий борг — 1532 млн дол. (2,69 EBITDA). Проєкт становить 2,9 % грошових коштів групи (415 млн дол.), тому фінансується власними коштами.</p>
+<p>Моделі чутливості показують, як змінюються NPV й термін окупності при зміні ціни, обсягу продажів, витрат і ставки дисконтування. Це дає керівництву не лише один базовий прогноз, а й конкретні пороги, за яких проєкт слід переглянути чи зупинити.</p>
+<p>Кеш-флоу враховує період будівництва, сезонність запуску та поступове нарощення оборотного капіталу. Основний акцент робиться на ліквідності: навіть за прибутковістю має бути достатньо коштів для сировини, зберігання, маркетингу та погашення короткострокових зобов’язань.</p>
 </div></section>
 
 <section id="risks"><div class="wrap">
 <h2>Ризики</h2>
 <figure class="visual">
-<svg viewBox="0 0 800 360" role="img" aria-label="Попередження про ризики"><rect width="800" height="360" fill="#f5f2ed"/><path d="M400 45l280 270H120Z" fill="#f0be62"/><path d="M400 85l215 205H185Z" fill="#fff6df"/><circle cx="400" cy="215" r="42" fill="#d8653b"/><text x="400" y="230" text-anchor="middle" font-family="Arial" font-size="58" font-weight="700" fill="#fff">!</text></svg>
+<img src="assets/risks.svg" alt="Попередження про ризики">
 <figcaption>Попередній контроль цін, попиту, витрат і безперервності постачання</figcaption>
 </figure>
 <p>Виявлено 12 ризиків. Найбільші втрати NPV, млн грн:</p>
@@ -212,12 +229,14 @@ footer a{color:var(--cold);word-break:break-all}
 <div class="box"><b>Песимістичний сценарій</b>NPV −232 млн грн; ймовірність збитку — 8,6 %.</div>
 <div class="box"><b>Заходи</b>диверсифікація каналів, контракти з мережами, резервне енергопостачання, штрафи в контракті на обладнання, хеджування курсу, резерв 10 % інвестицій, страхування майна, переривання діяльності й відповідальності.</div>
 </div>
+<p>Моніторинг ризиків проводиться щомісяця на першому році й щокварталу після стабілізації продажів. Для кожного ризику призначається власник, максимальний допустимий рівень і план реагування, тому контроль не обмежується загальним SWOT-аналізом.</p>
+<p>Особливу увагу приділено ланцюгу постачання та репутації: фінансові контракти доповнюють страховку партій, програми атестації постачальників і швидкий механізм відкликання. Комунікаційна реакція на інцидент включає повідомлення мережі, епізодичний контроль партій і прозору перевірку причин.</p>
 </div></section>
 
 <section id="plan"><div class="wrap">
 <h2>Календарний план</h2>
 <figure class="visual">
-<svg viewBox="0 0 800 360" role="img" aria-label="Календарний план"><rect width="800" height="360" fill="#edf4f0"/><rect x="90" y="55" width="620" height="250" rx="18" fill="#fff" stroke="#99b6aa" stroke-width="5"/><rect x="90" y="55" width="620" height="60" rx="18" fill="#5ba17b"/><g fill="#dde8e1"><rect x="125" y="145" width="150" height="28" rx="14"/><rect x="295" y="145" width="150" height="28" rx="14"/><rect x="465" y="145" width="210" height="28" rx="14"/><rect x="125" y="205" width="220" height="28" rx="14"/><rect x="365" y="205" width="310" height="28" rx="14"/><rect x="125" y="265" width="550" height="16" rx="8"/></g><g fill="#d96d3d"><circle cx="125" cy="265" r="12"/><circle cx="300" cy="265" r="12"/><circle cx="475" cy="265" r="12"/><circle cx="675" cy="265" r="12"/></g></svg>
+<img src="assets/plan.svg" alt="Календарний план">
 <figcaption>Підготовка майданчика → монтаж → пілот → комерційний запуск</figcaption>
 </figure>
 <ul class="tl">
@@ -227,12 +246,14 @@ footer a{color:var(--cold);word-break:break-all}
 <li><b>Комерційний запуск · жовтень–грудень 2027</b></li>
 <li><b>Вихід на потужність · 2030</b>З урахуванням затримок слід закласти ще 2–3 місяці.</li>
 </ul>
+<p>Усі попередні етапи мають контрольні точки для ухвалення рішення. Якщо пілот покаже низький повторний попит або слабку маржу, асортимент і канали продажів можна скоригувати до завершення повного введення лінії в експлуатацію.</p>
+<p>Паралельне виконання робіт скорочує графік: одночасно проводяться проєктування, попередні переговори з постачальниками, сертифікаційна підготовка й пошук персоналу. На критичному шляху залишаються монтаж, випробування, приймання й тестові партії.</p>
 </div></section>
 
 <section id="faq"><div class="wrap">
 <h2>Відповіді на запитання</h2>
 <figure class="visual">
-<svg viewBox="0 0 800 360" role="img" aria-label="Питання і відповіді"><rect width="800" height="360" fill="#f3f5ef"/><circle cx="400" cy="180" r="125" fill="#ddebcf"/><circle cx="400" cy="180" r="92" fill="#fff"/><text x="400" y="220" text-anchor="middle" font-family="Georgia" font-size="150" font-weight="700" fill="#55906c">?</text></svg>
+<img src="assets/faq.svg" alt="Питання і відповіді">
 <figcaption>Зручна щоденна порція для офісу, дому та доставки</figcaption>
 </figure>
 <details><summary>Чим проєкт відрізняється від LaStrava та «Легко!»?</summary><p>Це охолоджені страви зі стислим терміном придатності для мереж і доставки; наявні продукти розраховані на інші формати. Частку заміщення (20 %) враховано.</p></details>
@@ -246,12 +267,14 @@ footer a{color:var(--cold);word-break:break-all}
 <details><summary>Яка максимальна втрата?</summary><p>Близько 328 млн грн (61 % інвестицій) при зупинці через два роки за припущення часткового продажу майна*; обладнання можна перепрофілювати.</p></details>
 <details><summary>Що з безпечністю та відкликанням?</summary><p>НАССР, ISO 22000, лабораторія, температурний контроль. Відкликання партії (списання 8 % виручки) зменшило б NPV на 195 млн грн; передбачено страхування відповідальності.</p></details>
 <details><summary>Чи можливий експорт?</summary><p>Так, після сертифікації за вимогами ЄС; для готових страв це наступний етап, а не частина базового плану.</p></details>
+<p>Перед запуском споживачів також інформують про спосіб розігріву, термін придатності та особливості зберігання. Упаковка має містити зрозумілу повну інформацію про склад, алергени, поживність і температурний режим.</p>
+<p>Якщо до зони продажу не прибуває рефрижератор або спостерігається порушення холодового ланцюга, партія не допускається до реалізації до підтвердження безпечності. Це знижує репутаційні й фінансові втрати проєкту.</p>
 </div></section>
 
 <section id="docs"><div class="wrap">
 <h2>Матеріали проєкту</h2>
 <figure class="visual">
-<svg viewBox="0 0 800 360" role="img" aria-label="Матеріали та документація"><rect width="800" height="360" fill="#edf2f5"/><rect x="120" y="70" width="560" height="220" rx="18" fill="#fff" stroke="#9eb2bb" stroke-width="5"/><g fill="#69a17f"><rect x="170" y="110" width="220" height="140" rx="12"/><rect x="410" y="110" width="220" height="140" rx="12"/></g><g stroke="#fff" stroke-width="7"><path d="M200 145h160M200 170h160M200 195h120M440 145h160M440 170h160M440 195h120"/></g></svg>
+<img src="assets/docs.svg" alt="Матеріали та документація">
 <figcaption>Структура дослідження від ринку до фінансової моделі</figcaption>
 </figure>
 <div class="grid">
@@ -261,6 +284,8 @@ footer a{color:var(--cold);word-break:break-all}
 <div class="box"><b>Тема 7–8</b>Організаційний план; фінансовий план.</div>
 <div class="box"><b>Тема 9–10</b>Ризики й страхування; оформлення, презентація та експертиза.</div>
 </div>
+<p>Матеріали розроблено як узгоджену систему: спочатку описано ринок і цільову аудиторію, потім — продукт, технологію та організацію, а наприкінці — фінансову оцінку й заходи з ризиків. Така послідовність дозволяє перевірити логіку від ідеї до інвестиційного рішення.</p>
+<p>При навчальному показі особливу увагу варто приділити припущенням у моделі. Відмінності реальних обсягів, ціни чи собівартості слід порівнювати з критичними значеннями та оновлювати сценарії, а не інтерпретувати базовий прогноз як гарантований результат.</p>
 </div></section>
 </main>
 
@@ -287,6 +312,51 @@ function draw(k){
 var bs=document.querySelectorAll('.tabs button');
 bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(o){o.setAttribute('aria-pressed',o===b)});draw(b.getAttribute('data-k'))})});
 draw('rev');
+})();
+(function(){
+ var topics=Array.prototype.slice.call(document.querySelectorAll('main section'));
+ function activate(id,scroll){
+  topics.forEach(function(topic){
+   var active=topic.id===id;
+   topic.classList.toggle('active',active);
+   var title=topic.querySelector('h2');
+   if(title){title.setAttribute('aria-expanded',active?'true':'false')}
+  });
+  var nav=document.querySelector('nav');
+  nav.querySelectorAll('a').forEach(function(link){var selected=link.getAttribute('href')==='#'+id;link.setAttribute('aria-current',selected?'page':'false')});
+  if(scroll){
+   var target=document.getElementById(id);
+   if(target){target.scrollIntoView({behavior:'smooth',block:'start'})}
+  }
+ }
+ topics.forEach(function(topic){
+  var title=topic.querySelector('h2');
+  topic.classList.add('topic');
+  if(title){
+   title.setAttribute('role','button');
+   title.setAttribute('tabindex','0');
+   title.addEventListener('click',function(){
+    if(topic.classList.contains('active')){activate(null,false)}else{activate(topic.id,true)}
+   });
+   title.addEventListener('keydown',function(event){
+    if(event.key==='Enter'||event.key===' '){event.preventDefault();title.click()}
+   });
+  }
+ });
+ document.querySelectorAll('nav a').forEach(function(link){
+  link.addEventListener('click',function(event){
+   event.preventDefault();
+   var id=link.getAttribute('href').slice(1);
+   history.replaceState(null,'','#'+id);
+   activate(id,true);
+  });
+ });
+ window.addEventListener('hashchange',function(){
+  var id=location.hash.slice(1);
+  if(document.getElementById(id)){activate(id,false)}
+ });
+ var initial=location.hash.slice(1);
+ activate(document.getElementById(initial)?initial:'product',false);
 })();
 </script>
 </body>
