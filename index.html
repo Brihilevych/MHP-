@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FUCK YOU</title>
+  <meta name="description" content="A bold typographic web project.">
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Impact, Haettenschweiler, "Arial Black", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 50% 45%, #ef3e52 0 12%, transparent 12.3%),
+        linear-gradient(135deg, #090909 0 45%, #151515 45% 55%, #090909 55% 100%);
+      color: #fff;
+    }
+
+    main {
+      width: 100%;
+      padding: clamp(1rem, 4vw, 4rem);
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(4.25rem, 20vw, 18rem);
+      line-height: .78;
+      letter-spacing: -.055em;
+      text-transform: uppercase;
+      text-wrap: balance;
+      text-shadow:
+        .035em .035em 0 #b90e25,
+        .07em .07em 0 #151515;
+      transform: scaleX(.92);
+    }
+
+    .subtitle {
+      margin: clamp(1.5rem, 5vw, 3rem) 0 0;
+      font-family: system-ui, sans-serif;
+      font-size: clamp(.75rem, 1.5vw, 1rem);
+      font-weight: 800;
+      letter-spacing: .35em;
+      color: #ffbac3;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 25vw; }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      h1 { animation: enter 700ms cubic-bezier(.2,.9,.2,1) both; }
+      @keyframes enter {
+        from { opacity: 0; transform: scaleX(.92) scale(.86); }
+        to { opacity: 1; transform: scaleX(.92) scale(1); }
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>FUCK YOU</h1>
+    <p class="subtitle">Bold statement project</p>
+  </main>
+</body>
+</html>
